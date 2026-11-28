@@ -32,8 +32,8 @@ modules:
       - install -Dm644 com.st.STM32CubeMX.metainfo.xml /app/share/appdata/com.st.STM32CubeMX.metainfo.xml
     sources:
       - type: file 
-        url: https://sw-center.st.com/packs/resource/library/stm32cube_mx_v6181-lin.zip 
-        sha256: 08c4cef5487cd7d36c1f1e6e0267396a4e2e17f6aace401229ed7ed0baf7841f
+        url: https://sw-center.st.com/packs/resource/library/stm32cube_mx_v6190-lin.zip 
+        sha256: aa593afdd48c94ab2de2597ea2170f964679e9d5a66fa2c5c249d18d74900ea0
         dest-filename: stm32cube_mx.zip
       - type: file
         path: com.st.STM32CubeMX.metainfo.xml
